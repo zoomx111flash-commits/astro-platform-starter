@@ -1,0 +1,101 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Markdown from '../components/Markdown.astro';
+
+const portfolio = `
+# معرض أعمالنا
+## Our Portfolio
+
+شاهد بعضاً من تصاميم الشعارات التي أنجزناها لعملائنا
+`;
+---
+
+<Layout title="معرض الأعمال - Portfolio">
+    <div class="max-w-6xl mx-auto">
+        <Markdown content={portfolio} class="mb-12 text-center" />
+        
+        <div class="grid md:grid-cols-3 gap-8 mb-12">
+            <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+                <div class="h-64 bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+                    <div class="text-white text-6xl font-bold">Logo 1</div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-lg mb-2">شعار تجاري</h3>
+                    <p class="text-gray-600 text-sm">Business Logo Design</p>
+                </div>
+            </div>
+
+            <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+                <div class="h-64 bg-gradient-to-br from-green-500 to-teal-600 flex items-center justify-center">
+                    <div class="text-white text-6xl font-bold">Logo 2</div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-lg mb-2">شعار رياضي</h3>
+                    <p class="text-gray-600 text-sm">Sports Logo Design</p>
+                </div>
+            </div>
+
+            <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+                <div class="h-64 bg-gradient-to-br from-red-500 to-orange-600 flex items-center justify-center">
+                    <div class="text-white text-6xl font-bold">Logo 3</div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-lg mb-2">شعار مطعم</h3>
+                    <p class="text-gray-600 text-sm">Restaurant Logo Design</p>
+                </div>
+            </div>
+
+            <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+                <div class="h-64 bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center">
+                    <div class="text-white text-6xl font-bold">Logo 4</div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-lg mb-2">شعار تقني</h3>
+                    <p class="text-gray-600 text-sm">Tech Logo Design</p>
+                </div>
+            </div>
+
+            <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+                <div class="h-64 bg-gradient-to-br from-indigo-500 to-blue-600 flex items-center justify-center">
+                    <div class="text-white text-6xl font-bold">Logo 5</div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-lg mb-2">شعار طبي</h3>
+                    <p class="text-gray-600 text-sm">Medical Logo Design</p>
+                </div>
+            </div>
+
+            <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+                <div class="h-64 bg-gradient-to-br from-yellow-500 to-amber-600 flex items-center justify-center">
+                    <div class="text-white text-6xl font-bold">Logo 6</div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-lg mb-2">شعار عقاري</h3>
+                    <p class="text-gray-600 text-sm">Real Estate Logo Design</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-blue-600 text-white p-8 rounded-lg text-center mb-12">
+            <h2 class="text-3xl font-bold mb-4">جاهز لطلب تصميمك؟</h2>
+            <p class="text-xl mb-6">Ready to Order Your Design?</p>
+            <div class="space-y-4">
+                <a href="/payment" class="inline-block bg-white text-blue-600 hover:bg-gray-100 font-bold py-4 px-8 rounded-lg text-lg transition-colors">
+                    اطلب الآن - اختر طريقة الدفع 💳
+                    <br />
+                    <span class="text-sm">Order Now - Choose Payment Method</span>
+                </a>
+                <p class="text-lg mt-4">
+                    📧 Email: info@devilstore.com<br />
+                    💬 WhatsApp: +966XXXXXXXXX
+                </p>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <a href="/" class="inline-block bg-gray-600 hover:bg-gray-700 text-white font-bold py-3 px-6 rounded-lg transition-colors">
+                ← العودة للصفحة الرئيسية / Back to Home
+            </a>
+        </div>
+    </div>
+</Layout>

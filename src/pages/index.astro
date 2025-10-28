@@ -2,18 +2,91 @@
 import Layout from '../layouts/Layout.astro';
 import Markdown from '../components/Markdown.astro';
 
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
+const hero = `
+# خدمات تصميم الشعارات الاحترافية
+## Professional Logo Design Services
 
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
+نصمم شعارات احترافية وفريدة لعملك ومشروعك. شعار مميز يعكس هوية علامتك التجارية بأسلوب إبداعي واحترافي.
+
+We design professional and unique logos for your business. A distinctive logo that reflects your brand identity with creativity and professionalism.
+`;
+
+const services = `
+## خدماتنا / Our Services
+
+✓ تصميم شعارات احترافية / Professional Logo Design  
+✓ تصميم هوية بصرية متكاملة / Complete Brand Identity  
+✓ مراجعات غير محدودة / Unlimited Revisions  
+✓ ملفات بجميع الصيغ / All File Formats  
+✓ تسليم سريع / Fast Delivery
 `;
 ---
 
-<Layout title="Welcome to Astro.">
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
+<Layout title="خدمات تصميم الشعارات - Logo Design Services">
+    <div class="max-w-4xl mx-auto">
+        <Markdown content={hero} class="mb-12 text-center" />
+        
+        <div class="mb-12">
+            <Markdown content={services} class="text-lg" />
+        </div>
+
+        <div class="bg-gradient-to-r from-blue-600 to-purple-600 text-white p-8 rounded-lg mb-12">
+            <h3 class="text-3xl font-bold mb-4 text-center">الأسعار / Pricing</h3>
+            <div class="grid md:grid-cols-3 gap-6 text-center">
+                <div class="bg-white/10 p-6 rounded-lg">
+                    <h4 class="text-xl font-bold mb-2">لوقو جاهز</h4>
+                    <p class="text-sm mb-2">Ready-Made Logo</p>
+                    <p class="text-3xl font-bold mb-4">2 ريال</p>
+                    <ul class="text-sm space-y-2">
+                        <li>✓ اختر من تصاميم جاهزة</li>
+                        <li>✓ تسليم فوري</li>
+                        <li>✓ ملفات بصيغ متعددة</li>
+                    </ul>
+                </div>
+                <div class="bg-white/10 p-6 rounded-lg">
+                    <h4 class="text-xl font-bold mb-2">تصميم بسيط</h4>
+                    <p class="text-sm mb-2">Simple Design</p>
+                    <p class="text-3xl font-bold mb-4">3 ريال</p>
+                    <ul class="text-sm space-y-2">
+                        <li>✓ تصميم بسيط وأنيق</li>
+                        <li>✓ مراجعة واحدة</li>
+                        <li>✓ تسليم خلال يومين</li>
+                    </ul>
+                </div>
+                <div class="bg-white/20 p-6 rounded-lg border-2 border-white">
+                    <h4 class="text-xl font-bold mb-2">تصميم فخم</h4>
+                    <p class="text-sm mb-2">Luxury Design</p>
+                    <p class="text-3xl font-bold mb-4">5 ريال</p>
+                    <ul class="text-sm space-y-2">
+                        <li>✓ تصميم احترافي فاخر</li>
+                        <li>✓ مراجعات غير محدودة</li>
+                        <li>✓ جميع الصيغ المطلوبة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center space-y-4">
+            <a href="/payment" class="inline-block bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-8 rounded-lg text-lg transition-colors">
+                اطلب الآن - طرق الدفع
+                <br />
+                <span class="text-sm">Order Now - Payment Methods</span>
+            </a>
+            <br />
+            <a href="/logo-designer" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition-colors">
+                شاهد أعمالنا
+                <br />
+                <span class="text-sm">View Our Work</span>
+            </a>
+        </div>
+
+        <div class="mt-12 p-6 bg-gray-100 rounded-lg text-center">
+            <h3 class="text-2xl font-bold mb-4">تواصل معنا / Contact Us</h3>
+            <p class="mb-4">للطلب والاستفسار:</p>
+            <p class="text-lg">
+                📧 Email: info@devilstore.com<br />
+                💬 WhatsApp: +966XXXXXXXXX
+            </p>
+        </div>
+    </div>
 </Layout>
